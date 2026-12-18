@@ -8,7 +8,7 @@
 @implementation CloudXInMobiAdapterObjCTests
 
 - (void)testAdapterIsLinkedAndRegistered {
-    XCTAssertEqualObjects(CLXInMobiAdapterVersion, @"11.5.0.0");
+    XCTAssertEqualObjects(CLXInMobiAdapterVersion, @"11.6.0.0");
     XCTAssertNotNil(NSClassFromString(@"CLXInMobiInitializer"));
 }
 

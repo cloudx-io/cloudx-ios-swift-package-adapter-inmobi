@@ -38,6 +38,6 @@ jobs:
       - name: Verify artifact checksum
         run: |
           curl --fail --location --output /tmp/CloudXInMobiAdapter.xcframework.zip \
-            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-inmobi/releases/download/binary/11050000.0.0/CloudXInMobiAdapter.xcframework.zip
+            https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-inmobi/releases/download/binary/11060000.0.0/CloudXInMobiAdapter.xcframework.zip
           test "$(swift package compute-checksum /tmp/CloudXInMobiAdapter.xcframework.zip)" = \
-            "4a2d40837d59ea98d618373fe6f96662e72715017b3b1d6db0f71f5cb4693af2"
+            "e96f05c6720f295e79a7c78992321b0a913583767bd334dd83e20063544ca1a8"

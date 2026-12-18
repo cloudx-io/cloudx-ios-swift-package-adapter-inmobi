@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/InMobi/InMobiSDK-Swift-Package.git",
-            exact: "11.5.0"
+            exact: "11.6.0"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXInMobiAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-inmobi/releases/download/binary/11050000.0.0/CloudXInMobiAdapter.xcframework.zip",
-            checksum: "4a2d40837d59ea98d618373fe6f96662e72715017b3b1d6db0f71f5cb4693af2"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-inmobi/releases/download/binary/11060000.0.0/CloudXInMobiAdapter.xcframework.zip",
+            checksum: "e96f05c6720f295e79a7c78992321b0a913583767bd334dd83e20063544ca1a8"
         ),
         .target(
             name: "CloudXInMobiAdapterPackage",
